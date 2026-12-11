@@ -60,9 +60,7 @@ I'm passionate about Data Analytics, Business Intelligence, and transforming raw
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/dibakar-sabar-315611206/)
 
-https://github.com/dibakarsabar16-max/Dibakar-Sabar
-
-dibakasabar16@gmail.com
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/)
 
 ---
 
